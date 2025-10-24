@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <link rel="stylesheet" href="CSS/all.min.css">
+    <link rel="stylesheet" href="CSS/Framework.css">
+    <link rel="stylesheet" href="CSS/Master.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;500&amp;display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="sidebar p-fixed bg-white p-20" >
+        <h1 class="txt-c txt-cap f-20 p-relative">master</h1>
+        <ul class="mt-50">
+            <li>
+                <a class="p-10 mb-5 p-relative z-1 br-6 d-block" href="index.html">
+                    <i class="fa-regular fa-chart-bar fa-fw f-14 mr-5"></i>
+                    <span class="txt-cap f-14">dashboard</span>
+                </a>
+            </li>
+            <li>
+                <a class="p-10 mb-5 p-relative z-1 br-6 d-block" href="settings.html">
+                    <i class="fa-solid fa-gear fa-fw f-14 mr-5"></i>
+                    <span class="txt-cap f-14">settings</span>
+                </a>
+            </li>
+            <li>
+                <a class="active p-10 mb-5 p-relative z-1 br-6 d-block" href="profile.html">
+                    <i class="fa-regular fa-user fa-fw f-14 mr-5"></i>
+                    <span class="txt-cap f-14">profile</span>
+                </a>
+            </li>
+            <li>
+                <a class="p-10 mb-5 p-relative z-1 br-6 d-block" href="projects.html">
+                    <i class="fa-solid fa-diagram-project fa-fw f-14 mr-5"></i>
+                    <span class="txt-cap f-14">projects</span>
+                </a>
+            </li>
+            <li>
+                <a class="p-10 mb-5 p-relative z-1 br-6 d-block" href="courses.html">
+                    <i class="fa-solid fa-graduation-cap fa-fw f-14 mr-5"></i>
+                    <span class="txt-cap f-14">courses</span>
+                </a>
+            </li>
+            <li>
+                <a class="p-10 mb-5 p-relative z-1 br-6 d-block" href="friends.html">
+                    <i class="fa-regular fa-circle-user fa-fw f-14 mr-5"></i>
+                    <span class="txt-cap f-14">friends</span>
+                </a>
+            </li>
+            <li>
+                <a class="p-10 mb-5 p-relative z-1 br-6 d-block" href="files.html">
+                    <i class="fa-regular fa-file fa-fw f-14 mr-5"></i>
+                    <span class="txt-cap f-14">files</span>
+                </a>
+            </li>
+            <li>
+                <a class="p-10 mb-5 p-relative z-1 br-6 d-block" href="plans.html">
+                    <i class="fa-regular fa-credit-card fa-fw f-14 mr-5"></i>
+                    <span class="txt-cap f-14">plans</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+    <div class="content">
+        <div class="head p-15 d-flex jc-sbetween bg-white">
+            <div class="search p-relative">
+                <input type="search" placeholder="type a keyword" name="search" class="p-10 pl-30">
+            </div>
+            <div class="user d-flex ai-c">
+                <div class="icon p-relative mr-15">
+                    <i class="fa-regular fa-bell fa-lg" ></i>
+                </div>
+                <img src="Images/avatar.png" alt="user">
+            </div>
+        </div>
+        <div class="header m-20">
+            <h2 class="txt-cap">profile</h2>
+            <span class="p-relative">
+                <span></span>
+            </span>
+        </div>
+        <!-- start profile -->
+         <div class="profile d-grid p-20 gap-20">
+            <div class="box w-100 br-10 bg-white d-flex ai-c fg-1">
+                <div class="data d-flex fd-c ai-c p-20">
+                    <img class="mb-15" src="Images/avatar.png" alt="avatar">
+                    <h3 class="mb-15">Mohamed Ahmed</h3>
+                    <p class="mb-15 clr-888">Level 20</p>
+                    <span>
+                        <span style="width: 70%"></span>
+                    </span>
+                    <div class="eva d-flex mb-15">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <span class="clr-888 f-13">550 Rating</span>
+                </div>
+                <div class="information w-100">
+                    <div class="line p-20 b-b">
+                        <span class="d-block clr-888 f-15">General Information</span>
+                        <div class="text d-flex">
+                            <span class="clr-888 f-14">Full Name:<span class="clr-black f-15"> Mohamed Ahmed</span></span>
+                            <span class="clr-888 f-14">Gender:<span class="clr-black f-15"> Male</span></span>
+                            <span class="clr-888 f-14">Country:<span class="clr-black f-15"> Egypt</span></span>
+                            <div class="toggle">
+                                <input type="checkbox" id="one" checked>
+                                <label for="one"></label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="line p-20 b-b">
+                        <span class="d-block clr-888 f-15">Personal Information</span>
+                        <div class="text d-flex">
+                            <span class="clr-888 f-14">Email:<span class="clr-black f-15"> o@nn.sa</span></span>
+                            <span class="clr-888 f-14">Phone:<span class="clr-black f-15"> 019123456789</span></span>
+                            <span class="clr-888 f-14">Date Of Birth:<span class="clr-black f-15"> 25/10/1982</span></span>
+                            <div class="toggle">
+                                <input type="checkbox" id="two">
+                                <label for="two"></label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="line p-20 b-b">
+                        <span class="d-block clr-888 f-15">Job Information</span>
+                        <div class="text d-flex">
+                            <span class="clr-888 f-14">Title:<span class="clr-black f-15"> Full Stack Developer</span></span>
+                            <span class="clr-888 f-14">Programming Language:<span class="clr-black f-15"> Python</span></span>
+                            <span class="clr-888 f-14">Years Of Experience:<span class="clr-black f-15"> 15+</span></span>
+                            <div class="toggle">
+                                <input type="checkbox" id="three" checked>
+                                <label for="three"></label>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="line p-20">
+                        <span class="d-block clr-888 f-15">Billing Information</span>
+                        <div class="text d-flex">
+                            <span class="clr-888 f-14">Payment Method:<span class="clr-black f-15"> Paypal</span></span>
+                            <span class="clr-888 f-14">Email:<span class="clr-black f-15"> email@website.com</span></span>
+                            <span class="clr-888 f-14">Subscription:<span class="clr-black f-15"> Monthly</span></span>
+                            <div class="toggle">
+                                <input type="checkbox" id="four">
+                                <label for="four"></label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="box br-10 bg-white p-20">
+                <h3 class="f-25 mb-10">My Skills</h3>
+                <p class="f-15 clr-888 mb-20">Complete Skills List</p>
+                <div class="line d-flex b-b">
+                    <span class="p-btn bg-eee d-block w-fit mr-5 f-14 br-6">HTML</span>
+                    <span class="p-btn bg-eee d-block w-fit mr-5 f-14 br-6">Pugjs</span>
+                    <span class="p-btn bg-eee d-block w-fit f-14 br-6">HAML</span>
+                </div>
+                <div class="line d-flex b-b">
+                    <span class="p-btn bg-eee d-block w-fit mr-5 f-14 br-6">CSS</span>
+                    <span class="p-btn bg-eee d-block w-fit mr-5 f-14 br-6">SASS</span>
+                    <span class="p-btn bg-eee d-block w-fit f-14 br-6">Stylus</span>
+                </div>
+                <div class="line d-flex b-b">
+                    <span class="p-btn bg-eee d-block w-fit mr-5 f-14 br-6">Javascript</span>
+                    <span class="p-btn bg-eee d-block w-fit f-14 br-6">Typescript</span>
+                </div>
+                <div class="line d-flex b-b">
+                    <span class="p-btn bg-eee d-block w-fit mr-5 f-14 br-6">Vuejs</span>
+                    <span class="p-btn bg-eee d-block w-fit f-14 br-6">Reactjs</span>
+                </div>
+                <div class="line d-flex b-b">
+                    <span class="p-btn bg-eee d-block w-fit mr-5 f-14 br-6">Jest</span>
+                    <span class="p-btn bg-eee d-block w-fit f-14 br-6">Jasmine</span>
+                </div>
+                <div class="line d-flex b-b">
+                    <span class="p-btn bg-eee d-block w-fit mr-5 f-14 br-6">PHP</span>
+                    <span class="p-btn bg-eee d-block w-fit f-14 br-6">Laravel</span>
+                </div>
+                <div class="line d-flex">
+                    <span class="p-btn bg-eee d-block w-fit mr-5 f-14 br-6">Python</span>
+                    <span class="p-btn bg-eee d-block w-fit f-14 br-6">Django</span>
+                </div>
+            </div>
+            <div class="box br-10 bg-white p-20">
+                <h3 class="f-25 mb-10">Latest Activities</h3>
+                <p class="f-15 clr-888 mb-20">Latest Activities Done By The User</p>
+                <div class="line d-flex ai-c b-b">
+                    <img src="Images/activity-01.png" alt="1" class="mr-10">
+                    <div class="text">
+                        <span class="mb-10 d-block">Store</span>
+                        <p class="clr-888">Bought The Mastering Python Course</p>
+                    </div>
+                    <div class="duration">
+                        <span class="d-block mb-10">18:10</span>
+                        <span class="clr-888">Yesterday</span>
+                    </div>
+                </div>
+                <div class="line d-flex ai-c b-b">
+                    <img src="Images/activity-02.png" alt="2" class="mr-10">
+                    <div class="text">
+                        <span class="mb-10 d-block">Academy</span>
+                        <p class="clr-888">Got The PHP Certificate</p>
+                    </div>
+                    <div class="duration">
+                        <span class="d-block mb-10">16:05</span>
+                        <span class="clr-888">Yesterday</span>
+                    </div>
+                </div>
+                <div class="line d-flex ai-c b-b">
+                    <img src="Images/activity-03.png" alt="3" class="mr-10">
+                    <div class="text">
+                        <span class="mb-10 d-block">Badges</span>
+                        <p class="clr-888">Unlocked The 10 Skills Badge</p>
+                    </div>
+                    <div class="duration">
+                        <span class="d-block mb-10">18:05</span>
+                        <span class="clr-888">Yesterday</span>
+                    </div>
+                </div>
+                <div class="line d-flex ai-c">
+                    <img src="Images/activity-01.png" alt="1" class="mr-10">
+                    <div class="text">
+                        <span class="mb-10 d-block">Store</span>
+                        <p class="clr-888">Bought The Mastering Python Course</p>
+                    </div>
+                    <div class="duration">
+                        <span class="d-block mb-10">12:05</span>
+                        <span class="clr-888">Yesterday</span>
+                    </div>
+                </div>
+            </div>
+         </div>
+        <!-- end profile -->
+    </div>
+</body>
+</html>
